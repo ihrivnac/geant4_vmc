@@ -21,7 +21,7 @@
 
 #include <TMCRootManager.h>
 
-#include <Riostream.h>
+#include <iostream>
 #include <TDatabasePDG.h>
 #include <TGeoManager.h>
 #include <TGeoMaterial.h>

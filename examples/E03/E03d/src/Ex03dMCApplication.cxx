@@ -20,7 +20,7 @@
 #include "Ex03PrimaryGenerator.h"
 #include "Ex03dMCStack.h"
 
-#include <Riostream.h>
+#include <iostream>
 #include <TGeoManager.h>
 #include <TGeoUniformMagField.h>
 #include <TInterpreter.h>

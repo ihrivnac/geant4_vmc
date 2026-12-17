@@ -19,7 +19,7 @@
 #include "Ex01DetectorConstructionOld.h"
 #include "Ex01MCStack.h"
 
-#include <Riostream.h>
+#include <iostream>
 #include <TArrayD.h>
 #include <TGeoManager.h>
 #include <TGeoMaterial.h>

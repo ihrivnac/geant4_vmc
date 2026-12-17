@@ -22,7 +22,7 @@
 /// \date 06/03/2002
 /// \author I. Hrivnacova; IPN, Orsay
 
-#include <Riostream.h>
+#include <iostream>
 #include <TVirtualMC.h>
 
 #include "Ex03DetectorConstructionOld.h"

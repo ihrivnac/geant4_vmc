@@ -17,7 +17,7 @@
 /// \date 16/05/2005
 /// \author I. Hrivnacova; IPN, Orsay
 
-#include <Riostream.h>
+#include <iostream>
 #include <TClonesArray.h>
 #include <TError.h>
 #include <TParticle.h>

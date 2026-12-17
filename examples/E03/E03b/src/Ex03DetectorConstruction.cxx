@@ -23,7 +23,7 @@
 /// \date 06/03/2002
 /// \author I. Hrivnacova; IPN, Orsay
 
-#include <Riostream.h>
+#include <iostream>
 #include <TGeoElement.h>
 #include <TGeoManager.h>
 #include <TGeoMaterial.h>

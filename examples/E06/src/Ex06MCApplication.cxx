@@ -15,7 +15,7 @@
 /// \date 16/05/2005
 /// \author I. Hrivnacova; IPN, Orsay
 
-#include <Riostream.h>
+#include <iostream>
 #include <TGeoManager.h>
 #include <TGeoUniformMagField.h>
 #include <TInterpreter.h>

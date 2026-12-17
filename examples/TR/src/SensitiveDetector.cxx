@@ -17,7 +17,7 @@
 
 #include "SensitiveDetector.h"
 
-#include <Riostream.h>
+#include <iostream>
 #include <TVirtualMC.h>
 
 /// \cond CLASSIMP
