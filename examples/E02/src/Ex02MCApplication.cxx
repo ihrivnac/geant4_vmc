@@ -316,9 +316,8 @@ void Ex02MCApplication::GeneratePrimaries()
 void Ex02MCApplication::BeginEvent()
 {
   /// User actions at beginning of event.
-  /// Nothing to be done this example
 
-  fStack->SetObjectNumber();
+  fStack->SetObjectNumber(gMC->IsMT());
 }
 
 //_____________________________________________________________________________
