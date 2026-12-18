@@ -15,9 +15,9 @@
 /// \date 12/05/2012
 /// \author I. Hrivnacova; IPN, Orsay
 
-#include <iostream>
-
 #include "A01HodoscopeHit.h"
+
+#include <iostream>
 
 using namespace std;
 

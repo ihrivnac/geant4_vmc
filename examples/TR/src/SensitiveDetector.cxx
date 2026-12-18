@@ -17,8 +17,9 @@
 
 #include "SensitiveDetector.h"
 
-#include <iostream>
 #include <TVirtualMC.h>
+
+#include <iostream>
 
 /// \cond CLASSIMP
 ClassImp(VMC::TR::SensitiveDetector)

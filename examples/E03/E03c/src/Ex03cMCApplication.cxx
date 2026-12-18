@@ -23,7 +23,6 @@
 
 #include <TMCManager.h>
 
-#include <iostream>
 #include <TGeoManager.h>
 #include <TGeoUniformMagField.h>
 #include <TInterpreter.h>
@@ -37,6 +36,8 @@
 #include <TVirtualMC.h>
 
 #include <TLorentzVector.h>
+
+#include <iostream>
 
 using namespace std;
 

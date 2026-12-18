@@ -21,7 +21,6 @@
 
 #include <TMCRootManager.h>
 
-#include <iostream>
 #include <TDatabasePDG.h>
 #include <TGeoManager.h>
 #include <TGeoMaterial.h>
@@ -31,6 +30,8 @@
 #include <TROOT.h>
 #include <TRandom.h>
 #include <TVirtualMC.h>
+
+#include <iostream>
 
 using namespace std;
 

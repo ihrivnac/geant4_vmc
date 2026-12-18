@@ -21,13 +21,14 @@
 #include "Ex03CalorHit.h"
 #include "Ex03cDetectorConstruction.h"
 
-#include <iostream>
-#include <iomanip>
 #include <TLorentzVector.h>
 #include <TMCManager.h>
 #include <TMCRootManager.h>
 #include <TTree.h>
 #include <TVirtualMC.h>
+
+#include <iomanip>
+#include <iostream>
 
 /// \cond CLASSIMP
 ClassImp(Ex03cCalorimeterSD)
